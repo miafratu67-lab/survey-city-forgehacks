@@ -16,7 +16,7 @@ Syllabus links: [0620 Chemistry 2026–28](https://www.cambridgeinternational.or
 ## Provenance and disclosure
 The original Survey City prototype and classic modes were developed on 24 December 2026, during ForgeHacks. The learning-first route, seven pilot topic lessons, spaced review, and trained browser AI tutor were built on 25 December 2026 during the event. Earlier personal revision projects inspired the educational goal; their content archives were not imported into this competition build. AI coding assistance was used. The separate later curriculum expansion is not part of this submission. Included Three.js, Lucide and Barlow license files are in dist/.
 
-Live playable build: https://survey-city-forgehacks-preview.miaa-887.chatgpt.site/
+Live playable build: https://miafratu67-lab.github.io/survey-city-forgehacks/
 
 Browser requirements: a recent Chromium, Firefox or Safari browser. WebGL is optional; when unavailable, the game displays a static three-lane board. Run `python3 -m http.server 8080 --directory dist` and open http://localhost:8080/ or open dist/index.html directly. Run `node study-test.cjs` and `node tutor-test.cjs` for the reproducible checks.
 
