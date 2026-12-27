@@ -1,0 +1,27 @@
+{
+  "training": 128,
+  "labels": 8,
+  "vocab": 1662,
+  "known": 21,
+  "correct": 20,
+  "unknown": 11,
+  "rejected": 10,
+  "wrong": [
+    {
+      "t": "Why does finely ground limestone react with acid more quickly?",
+      "expected": "0-2",
+      "result": null,
+      "conf": 0.41264226205601456,
+      "sim": 0.2436520727480847,
+      "coverage": 0.5446428571428571
+    },
+    {
+      "t": "What is an enzyme linked immunosorbent assay?",
+      "expected": null,
+      "result": "1-1",
+      "conf": 0.7302666004502627,
+      "sim": 0.4084895552373286,
+      "coverage": 0.5121951219512195
+    }
+  ]
+}
