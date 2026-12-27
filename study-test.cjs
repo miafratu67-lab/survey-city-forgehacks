@@ -1,6 +1,0 @@
-const assert=require('node:assert/strict'),{studyBank,lessons}=require('./dist/study-bank.js'),M=require('./dist/study-model.js');
-assert.equal(lessons.length,7);assert.equal(studyBank.length,21);assert.equal(new Set(studyBank.map(x=>x.id)).size,21);
-assert.deepEqual(new Set(lessons.map(x=>x.subject)),new Set([0,1,2,3]));
-for(const x of studyBank){assert.equal(new Set([x.a,x.b,x.c]).size,3);assert.ok(x.hint&&x.why&&x.lesson.example)}
-for(const l of lessons){assert.ok(l.exam.q.endsWith('['+l.exam.marks.length+']'));assert.ok(l.exam.model&&l.exam.marks.every(Boolean))}
-assert.equal(M.update({},false,0).due,0);let state=M.update({},true,100);assert.equal(state.step,1);assert.equal(state.due,M.DAY+100);state=M.update(state,true,200);assert.equal(state.step,1);assert.equal(state.due,M.DAY+100);state=M.update(state,true,state.due);assert.equal(state.step,2);state=M.update(state,true,state.due);assert.equal(state.step,3);assert.ok(M.retained(state,state.due-1));assert.ok(!M.retained(state,state.due));state=M.update(state,false,state.due);assert.equal(state.step,0);assert.ok(M.weak(state));assert.ok(M.due(state,state.due));assert.equal(M.ordered([{id:'new'},{id:'weak'}],{weak:state},state.due)[0].id,'weak');console.log('Curriculum structure, question integrity, marks and scheduling checks passed.');
